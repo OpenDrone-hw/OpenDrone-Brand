@@ -1,6 +1,6 @@
 # OpenDrone brand
 
-The OpenDrone product identity: tokens, mark, wordmark, avatar, lockup, packaging and radio assets, generated from `src/` and `tokens/`.
+The OpenDrone product identity: tokens, mark, wordmark, avatar, lockup and radio assets, generated from `src/` and `tokens/`.
 
 Validate: `python3 tools/generate.py --check`
 
@@ -15,4 +15,4 @@ Validate: `python3 tools/generate.py --check`
 ## Pointers
 
 - `BRAND.md`: read before visual work
-- `radio/README.md`, `packaging/vistaprint.md`
+- `radio/README.md`
