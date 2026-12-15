@@ -2,6 +2,8 @@
 
 The OpenDrone product identity: tokens, mark, wordmark, avatar, lockup and radio assets, generated from `src/` and `tokens/`.
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 Validate: `python3 tools/generate.py --check`
 
 ## Boundaries
