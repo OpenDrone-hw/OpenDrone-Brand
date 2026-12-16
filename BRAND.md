@@ -17,6 +17,12 @@ live in `standards/production.json`.
 - Never specify physical production from a screen value. Match the approved
   Pantone chip and production panel.
 
+## Type
+
+Set OpenDrone text in Inter, headings and body, as on
+[opendrone.be](https://opendrone.be). Use JetBrains Mono for code and data. The
+wordmark is artwork: never retype it in a font.
+
 ## Logo use
 
 - Do not recolour, stretch, rotate, outline, add effects or rebuild the type.
