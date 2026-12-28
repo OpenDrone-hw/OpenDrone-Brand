@@ -15,10 +15,10 @@ standards and generated identity assets.
 - `BRAND.md`: identity, usage and trademark rules.
 - `tokens/`: canonical [DTCG 2025.10](https://www.designtokens.org/tr/2025.10/format/) screen tokens and theme resolver.
 - `tokens/dist/opendrone-tokens.css`: generated `--od-*` CSS custom properties for web consumers.
-- `standards/`: physical colour standards and retired values.
+- `standards/`: physical colour standards.
 - `src/`: canonical artwork and frozen type outlines.
 - `mark/`, `wordmark/`, `avatar/`, `lockup/`, `sheet/`: generated exports.
-- `radio/`: OpenDrone-branded EdgeTX fleet assets and the idempotent installer.
+- `radio/`: OpenDrone-branded EdgeTX assets and the idempotent installer.
 - `tools/`: deterministic, dependency-free generator.
 
 ## Workflow
@@ -38,7 +38,7 @@ The token CSS puts the resolver's default theme (light) on `:root`. The dark
 theme overrides only the values that differ, under
 `@media (prefers-color-scheme: dark)` (unless `data-theme="light"` is set) and
 under `[data-theme="dark"]`. Names are the token path with an `--od-` prefix:
-`color.brand.gold` (`#ffb700`) is `--od-color-brand-gold`. The header comment
+`color.brand.gold` is `--od-color-brand-gold`. The header comment
 names the generator and carries `content-sha256`, the SHA-256 of every byte
 after the header, so a vendored copy can be verified on its own.
 
@@ -47,5 +47,4 @@ renderer; SVG output is deterministic.
 
 ## Licence
 
-Generator code is MIT. OpenDrone and Incutec artwork is trademarked; see
-`BRAND.md` and `LICENSE`.
+Generator code is MIT. The artwork is not; see `BRAND.md` and `LICENSE`.
