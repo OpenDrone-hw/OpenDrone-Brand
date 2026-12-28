@@ -1,7 +1,7 @@
 # OpenDrone EdgeTX assets
 
 OpenDrone-branded boot audio, radio images and the installer used to apply the
-standard model layout to a mounted EdgeTX SD card.
+model layout of our test radios to a mounted EdgeTX SD card.
 
 ```sh
 python3 apply_radio_setup.py "/Volumes/RADIO" boot.wav
